@@ -1,0 +1,67 @@
+{
+  "kind": "graph",
+  "name": "review",
+  "title": "稿件审核与退修",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "提交稿件",
+      "row": 0,
+      "col": 0,
+      "shape": "terminal",
+      "color": 0
+    },
+    {
+      "id": "b",
+      "text": "格式合格？",
+      "row": 0,
+      "col": 1,
+      "shape": "decision",
+      "color": 0
+    },
+    {
+      "id": "c",
+      "text": "送交评审",
+      "row": 0,
+      "col": 2,
+      "shape": "terminal",
+      "color": 0
+    },
+    {
+      "id": "d",
+      "text": "补齐材料",
+      "row": 1,
+      "col": 1,
+      "color": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "a",
+      "target": "b"
+    },
+    {
+      "source": "b",
+      "target": "c",
+      "label": "是"
+    },
+    {
+      "source": "b",
+      "target": "d",
+      "label": "否"
+    },
+    {
+      "source": "d",
+      "target": "a",
+      "label": "重提",
+      "route": "left",
+      "dashed": true,
+      "color": 1
+    }
+  ],
+  "theme": {
+    "size": 23,
+    "node_width": 227,
+    "gap_x": 88
+  }
+}

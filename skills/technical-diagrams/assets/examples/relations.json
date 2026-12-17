@@ -1,0 +1,57 @@
+{
+  "kind": "graph",
+  "name": "relations",
+  "title": "藏品与档案关系",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "创作者",
+      "row": 0,
+      "col": 0,
+      "color": 0
+    },
+    {
+      "id": "b",
+      "text": "馆藏作品",
+      "row": 0,
+      "col": 1,
+      "color": 0
+    },
+    {
+      "id": "c",
+      "text": "展览",
+      "row": 0,
+      "col": 2,
+      "color": 0
+    },
+    {
+      "id": "d",
+      "text": "档案记录",
+      "row": 1,
+      "col": 1,
+      "shape": "store",
+      "color": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "a",
+      "target": "b",
+      "label": "创作"
+    },
+    {
+      "source": "b",
+      "target": "c",
+      "label": "展出于"
+    },
+    {
+      "source": "d",
+      "target": "b",
+      "label": "描述"
+    }
+  ],
+  "theme": {
+    "gap_x": 122,
+    "size": 22
+  }
+}

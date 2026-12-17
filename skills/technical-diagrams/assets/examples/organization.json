@@ -1,0 +1,50 @@
+{
+  "kind": "graph",
+  "name": "organization",
+  "title": "展览项目职责",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "项目协调组",
+      "row": 0,
+      "col": 1,
+      "color": 0
+    },
+    {
+      "id": "b",
+      "text": "策展组",
+      "row": 1,
+      "col": 0,
+      "color": 1
+    },
+    {
+      "id": "c",
+      "text": "场馆组",
+      "row": 1,
+      "col": 1,
+      "color": 1
+    },
+    {
+      "id": "d",
+      "text": "传播组",
+      "row": 1,
+      "col": 2,
+      "color": 1
+    }
+  ],
+  "edges": [
+    {
+      "source": "a",
+      "target": "b"
+    },
+    {
+      "source": "a",
+      "target": "c"
+    },
+    {
+      "source": "a",
+      "target": "d"
+    }
+  ],
+  "palette": "nature-deepblue-gold"
+}

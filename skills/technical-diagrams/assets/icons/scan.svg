@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="{{color}}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7 21V12H16M48 12H57V21M7 43V52H16M48 52H57V43M14 20V44M19 20V44M31 20V44M41 20V44M50 20V44"/>
+<path stroke-width="4" d="M25 21V43M36 21V43M46 21V43"/>
+</svg>

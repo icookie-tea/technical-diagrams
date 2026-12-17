@@ -1,0 +1,50 @@
+{
+  "kind": "graph",
+  "name": "fusion",
+  "title": "多源环境观测融合",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "卫星影像",
+      "row": 0,
+      "col": 0,
+      "color": 0
+    },
+    {
+      "id": "b",
+      "text": "地面测站",
+      "row": 0,
+      "col": 2,
+      "color": 0
+    },
+    {
+      "id": "c",
+      "text": "时空配准",
+      "row": 1,
+      "col": 1,
+      "color": 1
+    },
+    {
+      "id": "d",
+      "text": "融合产品",
+      "row": 2,
+      "col": 1,
+      "shape": "store",
+      "color": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "a",
+      "target": "c"
+    },
+    {
+      "source": "b",
+      "target": "c"
+    },
+    {
+      "source": "c",
+      "target": "d"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name":"监测与预警",
+  "canvas":{"width":940,"margin":14},
+  "theme":{"item_size":18,"col_title_size":21,"pad":12,"arrow_gap":34},
+  "palette":["#136C7A","#35568C","#99502C"],
+  "sections":[{
+    "title":"区域监测与预警（概念示意）",
+    "arrows":true,
+    "columns":[
+      {"title":"观测接入","color":0,"body":{"type":"row","children":[
+        {"type":"icon","name":"tabler-cloud-rain","caption":"降雨"},
+        {"type":"icon","name":"water-level","caption":"水位"},
+        {"type":"icon","name":"tabler-radar","caption":"雷达"}]}},
+      {"title":"分析研判","color":1,"body":{"type":"row","children":[
+        {"type":"icon","name":"tabler-chart-dots-3","caption":"关联分析"},
+        {"type":"icon","name":"tabler-clipboard-check","caption":"人工复核"}]}},
+      {"title":"预警发布","color":2,"body":{"type":"row","children":[
+        {"type":"icon","name":"tabler-bell","caption":"消息通知"},
+        {"type":"icon","name":"speaker","caption":"现场广播"}]}}
+    ]
+  }]
+}

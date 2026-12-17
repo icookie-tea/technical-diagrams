@@ -1,0 +1,91 @@
+{
+  "name": "产品质量评估与验证",
+  "canvas": {
+    "width": 970,
+    "margin": 12
+  },
+  "theme": {
+    "item_size": 18,
+    "col_title_size": 21,
+    "pad": 12,
+    "arrow_gap": 30
+  },
+  "palette": [
+    "#25768A"
+  ],
+  "sections": [
+    {
+      "title": "产品质量评估与验证",
+      "arrows": true,
+      "columns": [
+        {
+          "title": "样本准备",
+          "body": {
+            "type": "row",
+            "children": [
+              {
+                "type": "icon",
+                "name": "sensor",
+                "caption": "采集",
+                "height": 52
+              },
+              {
+                "type": "icon",
+                "name": "database",
+                "caption": "归档",
+                "height": 52
+              }
+            ]
+          },
+          "weight": 1.05
+        },
+        {
+          "title": "联合评估",
+          "body": {
+            "type": "row",
+            "children": [
+              {
+                "type": "stack",
+                "children": [
+                  "工艺约束",
+                  "容差范围"
+                ],
+                "frame": true
+              },
+              {
+                "type": "operator",
+                "text": "＋"
+              },
+              {
+                "type": "stack",
+                "children": [
+                  "视觉检测",
+                  "缺陷定位"
+                ],
+                "frame": true
+              }
+            ]
+          },
+          "weight": 1.88
+        },
+        {
+          "title": "结果复核",
+          "body": {
+            "type": "stack",
+            "children": [
+              {
+                "type": "row",
+                "children": [
+                  "核对样本",
+                  "确认偏差"
+                ]
+              },
+              "生成复核记录"
+            ]
+          },
+          "weight": 1.4
+        }
+      ]
+    }
+  ]
+}

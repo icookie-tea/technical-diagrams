@@ -1,0 +1,63 @@
+{
+  "kind": "graph",
+  "name": "layers",
+  "title": "运营数据与调度指令",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "调度中心",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": "b",
+      "text": "运营分析服务",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "id": "c",
+      "text": "现场采集终端",
+      "row": 2,
+      "col": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "c",
+      "target": "b",
+      "label": "状态记录"
+    },
+    {
+      "source": "b",
+      "target": "a",
+      "label": "分析结果"
+    },
+    {
+      "source": "a",
+      "target": "c",
+      "label": "调度指令",
+      "route": "right",
+      "dashed": true,
+      "color": 1
+    }
+  ],
+  "theme": {
+    "node_width": 388,
+    "gap_y": 112
+  },
+  "bands": [
+    {
+      "row": 0,
+      "text": "应用层"
+    },
+    {
+      "row": 1,
+      "text": "服务层"
+    },
+    {
+      "row": 2,
+      "text": "设备层"
+    }
+  ]
+}

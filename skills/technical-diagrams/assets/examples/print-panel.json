@@ -1,0 +1,13 @@
+{
+  "name":"课程建设",
+  "canvas":{"width":820,"margin":20},
+  "theme":{"item_size":18,"col_title_size":20},
+  "connect_sections":false,
+  "sections":[
+    {"title":"课程资源与支持服务","arrows":false,"columns":[
+      {"title":"教学资源","items":["课程讲义","案例材料","练习题库"]},
+      {"title":"实践环境","items":["实验设备","仿真软件","实践场地"]},
+      {"title":"学习支持","items":["答疑辅导","同伴互评","学习反馈"]}
+    ]}
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "馆藏数字化服务",
+  "canvas": {
+    "width": 970,
+    "margin": 12
+  },
+  "theme": {
+    "item_size": 18,
+    "col_title_size": 21,
+    "pad": 12,
+    "arrow_gap": 30
+  },
+  "palette": [
+    "#408A74"
+  ],
+  "sections": [
+    {
+      "title": "馆藏数字化服务",
+      "arrows": false,
+      "columns": [
+        {
+          "title": "资源组织",
+          "body": {
+            "type": "row",
+            "children": [
+              {
+                "type": "stack",
+                "children": [
+                  "档案目录",
+                  "图像索引",
+                  "版本记录"
+                ]
+              },
+              {
+                "type": "image",
+                "path": "../icons/database.svg",
+                "height": 92,
+                "weight": 0.65
+              }
+            ]
+          }
+        },
+        {
+          "title": "读者服务",
+          "body": {
+            "type": "row",
+            "children": [
+              {
+                "type": "icon",
+                "name": "monitor",
+                "caption": "阅览终端",
+                "color": "#21578A"
+              },
+              {
+                "type": "icon",
+                "name": "mobile",
+                "caption": "移动应用",
+                "color": "#087962"
+              },
+              {
+                "type": "icon",
+                "name": "speaker",
+                "caption": "语音导览",
+                "color": "#AF6318"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

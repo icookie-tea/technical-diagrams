@@ -1,0 +1,22 @@
+{
+  "name":"物流仓储核对流程",
+  "title":"物流仓储核对流程示意图",
+  "canvas":{"width":830,"margin":14},
+  "palette":["#235580","#0D766B","#554A87"],
+  "theme":{"item_size":18,"col_title_size":21,"arrow_gap":34,"pad":12},
+  "sections":[{"arrows":true,"columns":[
+    {"title":"录入方式","color":0,"weight":1,"body":{"type":"row","children":[
+      {"type":"icon","name":"scan","height":66,"caption":"扫码","caption_position":"bottom"},
+      {"type":"icon","name":"keyboard","height":66,"caption":"人工录入","caption_position":"bottom"}
+    ]}},
+    {"title":"联合核对","color":1,"weight":1.14,"body":{"type":"row","children":[
+      {"type":"icon","name":"database","height":66,"caption":"库存"},
+      {"type":"operator","text":"＋","weight":0.4},
+      {"type":"icon","name":"report","height":66,"caption":"订单"}
+    ]}},
+    {"title":"查看结果","color":2,"weight":1,"body":{"type":"row","children":[
+      {"type":"icon","name":"monitor","height":66,"caption":"电脑"},
+      {"type":"icon","name":"mobile","height":66,"caption":"手机"}
+    ]}}
+  ]}]
+}

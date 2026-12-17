@@ -1,0 +1,77 @@
+{
+  "kind": "graph",
+  "name": "handoff",
+  "title": "Service request",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "Submit",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": "b",
+      "text": "Receive",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "id": "c",
+      "text": "Review",
+      "row": 1,
+      "col": 1
+    },
+    {
+      "id": "d",
+      "text": "Resolve",
+      "row": 1,
+      "col": 2
+    },
+    {
+      "id": "e",
+      "text": "Confirm",
+      "row": 2,
+      "col": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "a",
+      "target": "b"
+    },
+    {
+      "source": "b",
+      "target": "c"
+    },
+    {
+      "source": "c",
+      "target": "d"
+    },
+    {
+      "source": "d",
+      "target": "e"
+    }
+  ],
+  "theme": {
+    "rounded": false
+  },
+  "palette": [
+    "#216D77",
+    "#785194",
+    "#167653"
+  ],
+  "bands": [
+    {
+      "row": 0,
+      "text": "Intake"
+    },
+    {
+      "row": 1,
+      "text": "Support"
+    },
+    {
+      "row": 2,
+      "text": "Customer"
+    }
+  ]
+}

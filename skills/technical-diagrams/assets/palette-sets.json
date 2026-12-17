@@ -1,0 +1,120 @@
+{
+  "source": "https://color.amfe.space/",
+  "default": "nature-teal-coral",
+  "sets": {
+    "nature-teal-coral": {
+      "palette_id": 136,
+      "colors": [
+        "#306778",
+        "#F37C61",
+        "#89BDC9",
+        "#E3BC9E",
+        "#6EA7A4"
+      ],
+      "roles": [
+        "深青",
+        "珊瑚橙",
+        "浅蓝青",
+        "沙色",
+        "灰青"
+      ]
+    },
+    "soft-multi": {
+      "palette_id": 113,
+      "colors": [
+        "#5b99c5",
+        "#faa256",
+        "#badaba",
+        "#f0afaf",
+        "#c2bfd7",
+        "#cde0cc",
+        "#f7bfbf",
+        "#b1ddf0"
+      ],
+      "roles": [
+        "蓝",
+        "橙",
+        "浅绿",
+        "浅粉",
+        "浅紫",
+        "薄荷",
+        "桃红",
+        "浅蓝"
+      ]
+    },
+    "nature-deepblue-gold": {
+      "palette_id": 140,
+      "colors": [
+        "#1A3B58",
+        "#25668E",
+        "#2E7DAC",
+        "#A17523",
+        "#DFBE78"
+      ],
+      "roles": [
+        "深蓝",
+        "中蓝",
+        "亮蓝",
+        "暗金",
+        "浅金"
+      ]
+    },
+    "nature-green-blue": {
+      "palette_id": 170,
+      "colors": [
+        "#B0D294",
+        "#349F48",
+        "#1D79B2",
+        "#E9AB85",
+        "#CC695F"
+      ],
+      "roles": [
+        "浅绿",
+        "深绿",
+        "蓝",
+        "浅橙",
+        "砖红"
+      ]
+    },
+    "ebio-high-contrast": {
+      "palette_id": 202,
+      "colors": [
+        "#D5281D",
+        "#3E9C6A",
+        "#12145F",
+        "#A53E7F",
+        "#E28E94"
+      ],
+      "roles": [
+        "红",
+        "绿",
+        "深蓝紫",
+        "玫红",
+        "浅粉"
+      ]
+    },
+    "nature-vivid": {
+      "palette_id": 101,
+      "colors": [
+        "#CC247C",
+        "#E95351",
+        "#F7A24F",
+        "#FBEB66",
+        "#4EA660",
+        "#79CAFB",
+        "#5292F7",
+        "#AA77E9"
+      ],
+      "roles": [
+        "洋红",
+        "红",
+        "橙",
+        "黄",
+        "绿",
+        "浅蓝",
+        "蓝",
+        "紫"
+      ]
+    }
+  }
+}

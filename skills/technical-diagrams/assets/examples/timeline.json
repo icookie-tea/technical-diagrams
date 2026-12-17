@@ -1,0 +1,30 @@
+{
+  "kind": "timeline",
+  "title": "数字化迁移计划",
+  "periods": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "tasks": [
+    {
+      "text": "档案梳理",
+      "start": 0,
+      "end": 1,
+      "milestone": false
+    },
+    {
+      "text": "分批迁移",
+      "start": 1,
+      "end": 3,
+      "milestone": false
+    },
+    {
+      "text": "验收",
+      "start": 3,
+      "end": 3,
+      "milestone": true
+    }
+  ]
+}

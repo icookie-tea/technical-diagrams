@@ -1,0 +1,212 @@
+{
+  "title": "检测数据处理与质量复核（概念示意）",
+  "palette": [
+    "#5929B7",
+    "#16804F",
+    "#2472BB",
+    "#A32891",
+    "#D66A13"
+  ],
+  "canvas": {
+    "width": 970,
+    "margin": 14
+  },
+  "theme": {
+    "item_size": 18,
+    "col_title_size": 20,
+    "row_title_size": 19,
+    "row_pad": 9,
+    "pad": 12,
+    "arrow_gap": 29,
+    "row_gap": 18
+  },
+  "sections": [
+    {
+      "color": 1,
+      "rows": [
+        {
+          "title": "多源数据采集与处理",
+          "color": 2,
+          "columns": [
+            {
+              "title": "输入序列",
+              "body": {
+                "type": "stack",
+                "children": [
+                  "观测序列",
+                  "环境变量",
+                  "历史记录"
+                ]
+              },
+              "weight": 1
+            },
+            {
+              "title": "时空特征提取",
+              "body": {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "matrix",
+                    "mode": "schematic",
+                    "height": 82,
+                    "frame": true,
+                    "caption": "空间注意力",
+                    "color": "#7543AF",
+                    "rows": 5,
+                    "cols": 5
+                  },
+                  {
+                    "type": "strip",
+                    "mode": "schematic",
+                    "height": 82,
+                    "frame": true,
+                    "caption": "时间注意力",
+                    "color": "#299960"
+                  },
+                  {
+                    "type": "cube",
+                    "mode": "schematic",
+                    "height": 82,
+                    "frame": true,
+                    "caption": "融合特征",
+                    "color": "#E39B18"
+                  }
+                ]
+              },
+              "weight": 2.45
+            },
+            {
+              "title": "模型输出",
+              "body": {
+                "type": "stack",
+                "children": [
+                  "状态估计",
+                  "趋势预测",
+                  "不确定性"
+                ]
+              },
+              "weight": 1
+            }
+          ]
+        },
+        {
+          "title": "联合判定与复核",
+          "color": 1,
+          "columns": [
+            {
+              "title": "判定依据",
+              "body": {
+                "type": "stack",
+                "children": [
+                  "状态估计",
+                  "产品规范",
+                  "工艺要求"
+                ]
+              }
+            },
+            {
+              "title": "联合评估",
+              "body": {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "stack",
+                    "children": [
+                      "工艺约束",
+                      "容差范围"
+                    ],
+                    "frame": true
+                  },
+                  {
+                    "type": "operator",
+                    "text": "＋"
+                  },
+                  {
+                    "type": "stack",
+                    "children": [
+                      "视觉检测",
+                      "缺陷定位"
+                    ],
+                    "frame": true
+                  }
+                ]
+              },
+              "weight": 1.88
+            },
+            {
+              "title": "结果复核",
+              "body": {
+                "type": "stack",
+                "children": [
+                  {
+                    "type": "row",
+                    "children": [
+                      "核对样本",
+                      "确认偏差"
+                    ]
+                  },
+                  "生成复核记录"
+                ]
+              },
+              "weight": 1.4
+            }
+          ]
+        },
+        {
+          "title": "报告归档与发布",
+          "color": 4,
+          "columns": [
+            {
+              "title": "复核资料",
+              "body": {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "stack",
+                    "children": [
+                      "检验记录",
+                      "复核结论"
+                    ]
+                  },
+                  {
+                    "type": "image",
+                    "path": "../icons/report.svg",
+                    "height": 74,
+                    "weight": 0.65
+                  }
+                ]
+              }
+            },
+            {
+              "title": "归档",
+              "body": {
+                "type": "icon",
+                "name": "database",
+                "caption": "质量档案"
+              }
+            },
+            {
+              "title": "报告查阅",
+              "body": {
+                "type": "row",
+                "children": [
+                  {
+                    "type": "icon",
+                    "name": "monitor",
+                    "caption": "工作站"
+                  },
+                  {
+                    "type": "icon",
+                    "name": "mobile",
+                    "caption": "移动端"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "connect_rows": true
+    }
+  ]
+}

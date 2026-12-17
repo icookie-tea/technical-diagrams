@@ -1,0 +1,78 @@
+{
+  "kind": "graph",
+  "name": "档案接收",
+  "title": "捐赠档案接收与权属审核",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "接收捐赠材料",
+      "row": 0,
+      "col": 0,
+      "shape": "terminal",
+      "color": 0
+    },
+    {
+      "id": "b",
+      "text": "权属明确？",
+      "row": 2,
+      "col": 0,
+      "shape": "decision",
+      "color": 0
+    },
+    {
+      "id": "c",
+      "text": "登记入册",
+      "row": 3,
+      "col": 0,
+      "shape": "terminal",
+      "color": 0
+    },
+    {
+      "id": "d",
+      "text": "请捐赠方补交证明",
+      "row": 2,
+      "col": 1,
+      "color": 1
+    },
+    {
+      "id": "review",
+      "text": "核查权属",
+      "row": 1,
+      "col": 0
+    }
+  ],
+  "edges": [
+    {
+      "source": "a",
+      "target": "review"
+    },
+    {
+      "source": "review",
+      "target": "b"
+    },
+    {
+      "source": "b",
+      "target": "c",
+      "label": "是"
+    },
+    {
+      "source": "b",
+      "target": "d",
+      "label": "否"
+    },
+    {
+      "source": "d",
+      "target": "review",
+      "label": "补件后",
+      "route": "right",
+      "dashed": true,
+      "color": 1
+    }
+  ],
+  "theme": {
+    "size": 23,
+    "node_width": 227,
+    "gap_x": 88,
+    "gap_y": 96
+  }
+}

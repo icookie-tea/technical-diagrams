@@ -1,0 +1,75 @@
+{
+  "kind": "graph",
+  "name": "roadmap",
+  "title": "材料研发路线",
+  "nodes": [
+    {
+      "id": "a",
+      "text": "需求分析",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "id": "b",
+      "text": "试样制备",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "id": "c",
+      "text": "性能测试",
+      "row": 0,
+      "col": 2
+    },
+    {
+      "id": "d",
+      "text": "形成工艺规范",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "id": "e",
+      "text": "试产验证",
+      "row": 1,
+      "col": 1
+    },
+    {
+      "id": "f",
+      "text": "候选材料筛选",
+      "row": 1,
+      "col": 2
+    }
+  ],
+  "edges": [
+    {
+      "source": "a",
+      "target": "b"
+    },
+    {
+      "source": "b",
+      "target": "c"
+    },
+    {
+      "source": "c",
+      "target": "f"
+    },
+    {
+      "source": "f",
+      "target": "e"
+    },
+    {
+      "source": "e",
+      "target": "d"
+    }
+  ],
+  "bands": [
+    {
+      "row": 0,
+      "text": "试验研究"
+    },
+    {
+      "row": 1,
+      "text": "工艺转化"
+    }
+  ]
+}

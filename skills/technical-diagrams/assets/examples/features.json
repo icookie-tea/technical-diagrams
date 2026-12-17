@@ -1,0 +1,83 @@
+{
+  "name": "多源时序特征融合（概念示意）",
+  "canvas": {
+    "width": 970,
+    "margin": 12
+  },
+  "theme": {
+    "item_size": 18,
+    "col_title_size": 21,
+    "pad": 12,
+    "arrow_gap": 30
+  },
+  "palette": [
+    "#D87410"
+  ],
+  "sections": [
+    {
+      "title": "多源时序特征融合（概念示意）",
+      "arrows": true,
+      "columns": [
+        {
+          "title": "输入序列",
+          "body": {
+            "type": "stack",
+            "children": [
+              "观测序列",
+              "环境变量",
+              "历史记录"
+            ]
+          },
+          "weight": 1
+        },
+        {
+          "title": "时空特征提取",
+          "body": {
+            "type": "row",
+            "children": [
+              {
+                "type": "matrix",
+                "mode": "schematic",
+                "height": 82,
+                "frame": true,
+                "caption": "空间注意力",
+                "color": "#7543AF",
+                "rows": 5,
+                "cols": 5
+              },
+              {
+                "type": "strip",
+                "mode": "schematic",
+                "height": 82,
+                "frame": true,
+                "caption": "时间注意力",
+                "color": "#299960"
+              },
+              {
+                "type": "cube",
+                "mode": "schematic",
+                "height": 82,
+                "frame": true,
+                "caption": "融合特征",
+                "color": "#E39B18"
+              }
+            ]
+          },
+          "weight": 2.45
+        },
+        {
+          "title": "模型输出",
+          "body": {
+            "type": "stack",
+            "children": [
+              "状态估计",
+              "趋势预测",
+              "不确定性"
+            ]
+          },
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

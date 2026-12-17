@@ -1,0 +1,108 @@
+{
+  "name": "示例",
+  "canvas": {
+    "width": 1500,
+    "margin": 22
+  },
+  "palette": "nature-teal-coral",
+  "title": {
+    "text": "课题X：总体技术路线与研究框架",
+    "color": 0
+  },
+  "connect_sections": true,
+  "sections": [
+    {
+      "label": "专题一",
+      "title": "数据基础与模型能力构建",
+      "color": 0,
+      "arrows": true,
+      "columns": [
+        {
+          "title": "数据接入与治理",
+          "items": [
+            "多源数据接入",
+            "统一时空对齐",
+            "数据质量校验"
+          ],
+          "icons": [
+            {"name": "database", "caption": "数据底座"}
+          ]
+        },
+        {
+          "title": "模型训练与验证",
+          "items": [
+            "特征工程构造",
+            "模型训练调优",
+            "交叉验证评估"
+          ],
+          "icons": [
+            {"name": "chip", "caption": "智能模型"}
+          ]
+        },
+        {
+          "title": "业务应用与发布",
+          "items": [
+            "风险识别研判",
+            "预警信息发布",
+            "处置闭环跟踪"
+          ],
+          "icons": [
+            {"name": "monitor", "caption": "平台应用"}
+          ]
+        }
+      ]
+    },
+    {
+      "label": "专题二",
+      "title": "知识驱动与业务协同机制",
+      "color": 1,
+      "rows": [
+        {
+          "title": "知识组织层",
+          "color": 1,
+          "arrows": true,
+          "columns": [
+            {
+              "title": "知识抽取",
+              "items": ["实体识别", "关系抽取", "规则约束"]
+            },
+            {
+              "title": "图谱构建",
+              "items": ["实体对齐", "关系融合", "质量校验"]
+            },
+            {
+              "title": "知识服务",
+              "items": ["图谱检索", "路径推理", "证据追溯"],
+              "icons": [
+                {"name": "network", "caption": "知识图谱"}
+              ]
+            }
+          ]
+        },
+        {
+          "title": "协同应用层",
+          "color": 2,
+          "arrows": true,
+          "columns": [
+            {
+              "title": "方案校审",
+              "items": ["条款解析", "参数核验", "问题标注"]
+            },
+            {
+              "title": "现场核验",
+              "items": ["作业窗口比对", "证据绑定", "偏差识别"]
+            },
+            {
+              "title": "闭环处置",
+              "items": ["分级处置", "复测销项", "版本更新"],
+              "icons": [
+                {"name": "shield", "caption": "安全闭环"},
+                {"name": "mobile", "caption": "移动终端"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
